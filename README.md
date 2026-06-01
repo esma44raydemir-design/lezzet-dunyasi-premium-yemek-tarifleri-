@@ -49,3 +49,32 @@ YemekTarifleri/
 ├── tarif.php              # Dinamik tarif detay ve YouTube video sayfası
 ├── tarifler.php           # 20 adet tarife ait tüm verilerin tutulduğu PHP dizisi
 └── README.md              # Proje dökümantasyonu
+```
+
+---
+
+## 🛠️ Kullanılan Teknolojiler
+
+- **Backend Logic**: PHP (Oturum yönetimi, dinamik veri çekme, premium içerik yetkilendirme)
+- **Frontend Tasarım**: HTML5, Vanilla CSS3 (Custom Properties/Değişkenler, Flexbox, CSS Grid, Glassmorphism, Keyframe Animations)
+- **Dinamik İşlemler**: Vanilla JavaScript (Kategori filtreleme ve mobil menü etkileşimleri)
+- **Tipografi & İkonlar**: Google Fonts (Poppins), FontAwesome (Sosyal medya ve arayüz ikonları)
+
+---
+
+## 🚀 Kurulum ve Çalıştırma
+
+Projeyi yerel bilgisayarınızda çalıştırmak için aşağıdaki adımları takip edebilirsiniz:
+
+1. **WampServer, XAMPP veya Laragon** gibi bir yerel PHP sunucu yazılımı kurun.
+2. Bu proje klasörünü yerel sunucunuzun kök dizinine kopyalayın (Örn: `C:\wamp64\www\php_practies\YemekTarifleri`).
+3. WampServer/XAMPP servislerini başlatın.
+4. Tarayıcınızın adres çubuğuna şu adresi yazarak projeyi çalıştırın:
+   ```text
+   http://localhost/php_practies/YemekTarifleri/
+   ```
+
+---
+
+## 👩‍🎓 Proje Amacı ve Final Kuralları
+Bu proje, üniversite web programlama dersi **Final Ödevi** kapsamında geliştirilmiştir. Vize projesindeki PHP login ve oturum yönetimi kurallarına sadık kalınarak, modern tasarım ilkeleri (kullanılabilirlik, okunabilirlik, estetik) doğrultusunda sıfırdan hayata geçirilmiştir.
